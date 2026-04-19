@@ -32,7 +32,8 @@
         @foreach ($produits as $produit) 
             <div class="produit"> 
                 <h3>{{ $produit['nom'] }}</h3> 
-                <p>Prix : {{ $produit['prix'] }} DT</p> 
+                <p>Prix : {{ $produit['prix'] }} DTphp artisan make:controller ArticleController --resource
+</p> 
             </div> 
         @endforeach 
     @else 
